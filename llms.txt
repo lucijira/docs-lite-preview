@@ -1,0 +1,100 @@
+# MapTiler documentation
+
+> Guides for MapTiler maps, map design, data and location services.
+
+- [MapTiler documentation](https://docs.maptiler.com/index.md): Tutorials, examples, and API reference for building map applications.
+- [Platform updates](https://docs.maptiler.com/updates/index.md): Main updates of MapTiler products, changelogs, and migration guides.
+- [MapTiler Planet – release 2026-11-07](https://docs.maptiler.com/updates/data/planet-v4-latest/index.md): Bi-weekly statistical report for MapTiler Planet
+- [MapTiler Geocoding – release 2.15.25](https://docs.maptiler.com/updates/geocoding/geocoding-latest/index.md): Statistical report for MapTiler Geocoding
+- [Deprecated maps and datasets](https://docs.maptiler.com/updates/deprecated/index.md): How deprecated maps and datasets affect your projects.
+- [New MapTiler interface](https://docs.maptiler.com/updates/new-interface/index.md): Intro to the new MapTiler interface and features for existing users.
+- [Getting started](https://docs.maptiler.com/guides/getting-started/index.md): Create an account, pick a map, and choose your next step.
+- [Projects](https://docs.maptiler.com/guides/getting-started/projects/index.md): What projects are and how to organize them.
+- [Catalog](https://docs.maptiler.com/guides/getting-started/catalog/index.md): Understand MapTiler's Catalog of ready-made maps and datasets.
+- [Use a map](https://docs.maptiler.com/guides/using-map/index.md): Link, embed, or use your map in other tools.
+- [Use a static map image](https://docs.maptiler.com/guides/maps-apis/static-maps/static-maps-for-your-web/index.md): Use static, non-zoomable map images for web or graphic design.
+- [Define area of static map image](https://docs.maptiler.com/guides/maps-apis/static-maps/static-map-area/index.md): Learn how to define the area for static map images.
+- [Static map with markers](https://docs.maptiler.com/guides/maps-apis/static-maps/static-map-with-markers/index.md): Add various types of markers to your static map images.
+- [Static map with lines or polygons](https://docs.maptiler.com/guides/maps-apis/static-maps/static-map-with-lines/index.md): Generate static map images with custom lines or highlighted areas.
+- [Use a configurable link to map](https://docs.maptiler.com/guides/using-map/link/index.md): Create and customize direct links to MapTiler maps.
+- [Embed map with iFrame](https://docs.maptiler.com/guides/using-map/iframe/index.md): Embed MapTiler maps in your website with an iFrame.
+- [Use MapTiler maps in ATAK](https://docs.maptiler.com/guides/using-map/atak-maps/index.md): Add MapTiler basemaps to ATAK on Android.
+- [Add a map to desktop GIS](https://docs.maptiler.com/guides/using-map/desktop-gis/index.md): Load MapTiler maps in QGIS, ArcGIS Pro, and other GIS software.
+- [Print maps with MapTiler QGIS plugin](https://docs.maptiler.com/guides/qgis/print/index.md): Print high-resolution vector maps in QGIS using MapTiler plugin.
+- [Design your map](https://docs.maptiler.com/guides/map-design/index.md): Customize Catalog maps using our no-code map design editor.
+- [Get started with Map Designer](https://docs.maptiler.com/guides/map-design/editor/index.md): Introduction to our no-code map design editor tool
+- [Default map view](https://docs.maptiler.com/guides/map-design/editor/default-view/index.md): Set the initial position, zoom, tilt, and rotation of maps.
+- [Data sources](https://docs.maptiler.com/guides/map-design/editor/data-sources/index.md): Add, replace, or remove data sources in your maps.
+- [Layer styling](https://docs.maptiler.com/guides/map-design/editor/layers/styling/index.md): Style map layers and adjust colors in Map Designer.
+- [Style by zoom range](https://docs.maptiler.com/guides/map-design/editor/layers/zoom-range/index.md): Style map features based on the current zoom level.
+- [Add a new style layer](https://docs.maptiler.com/guides/map-design/editor/layers/new-layer/index.md): Learn how to add new style layers to maps.
+- [Layer filters](https://docs.maptiler.com/guides/map-design/editor/layers/filtering/index.md): Filter map data using various attributes in Map Designer.
+- [Advanced editing: style JSON](https://docs.maptiler.com/guides/map-design/editor/json/index.md): For expert cartographers: edit style JSON and complex expressions.
+- [Publish changes](https://docs.maptiler.com/guides/map-design/how-to-publish-a-map/index.md): How saving and publishing map and dataset changes works.
+- [Map icons](https://docs.maptiler.com/guides/map-design/icons/index.md): Types of map icons and how to work with them.
+- [Prepare custom icons](https://docs.maptiler.com/guides/map-design/icons/prepare-custom-icons/index.md): How to prepare, upload, and use custom map icons.
+- [Manage icon sets](https://docs.maptiler.com/guides/map-design/icons/manage-icon-sets/index.md): How to use and manage entire map icon sets.
+- [Using raster sprites (legacy)](https://docs.maptiler.com/guides/map-design/icons/sprites/index.md): How to upload custom icons using the legacy sprite format.
+- [Migrated icon sets (legacy)](https://docs.maptiler.com/guides/map-design/icons/migrated-sets/index.md): What are migrated icon sets and how to work with them.
+- [Map patterns](https://docs.maptiler.com/guides/map-design/icons/patterns/index.md): Learn how to use and upload custom map patterns.
+- [Custom watermark](https://docs.maptiler.com/guides/map-design/icons/watermark/index.md): Add a custom watermark to protect or brand your maps.
+- [Style individual buildings](https://docs.maptiler.com/guides/map-design/feature-highlighting/buildings/index.md): How to highlight specific buildings on map
+- [Highlight a national boundary](https://docs.maptiler.com/guides/map-design/feature-highlighting/boundaries/index.md): Learn how to highlight specific country national boundaries.
+- [Highlight a country](https://docs.maptiler.com/guides/map-design/feature-highlighting/countries/index.md): Highlight specific countries using Dataviz and Countries tileset.
+- [Enhance coastlines with Land Gradient](https://docs.maptiler.com/guides/map-design/feature-highlighting/coastlines/index.md): Enhance coastlines using the Land Gradient tileset technique.
+- [Add a drop shadow to land](https://docs.maptiler.com/guides/map-design/feature-highlighting/drop-shadow/index.md): Style land features with a creative drop-shadow effect.
+- [Highlight a country with masking](https://docs.maptiler.com/guides/map-design/feature-highlighting/masking/index.md): Highlight specific countries by masking other vector features.
+- [Style terrain with hillshading](https://docs.maptiler.com/guides/map-design/terrain/hillshading/index.md): How to add hillshade in various colors
+- [Enhance terrain with hand-drawn hillshading](https://docs.maptiler.com/guides/map-design/terrain/hand-drawn-hillshading/index.md): Enhance terrain with artistic hand-drawn hillshading tileset.
+- [Style terrain with color relief](https://docs.maptiler.com/guides/map-design/terrain/color-relief/index.md): How to style terrain with color relief
+- [Worldview](https://docs.maptiler.com/guides/map-design/worldview/index.md): Map localization: language, translation, units, and disputed borders.
+- [Change language in a map](https://docs.maptiler.com/guides/map-design/worldview/language/index.md): How to change the map language in MapTiler Cloud.
+- [Elevation in feet](https://docs.maptiler.com/guides/map-design/worldview/units/index.md): Switch map contour lines and mountain peaks to feet.
+- [Disputed borders](https://docs.maptiler.com/guides/map-design/worldview/borders/index.md): Display disputed borders according to selected country policies.
+- [Map attribution and how to add it](https://docs.maptiler.com/guides/map-design/attribution/add-attribution/index.md): Add mandatory license attribution to your MapTiler maps manually.
+- [Get a map without attribution](https://docs.maptiler.com/guides/map-design/attribution/remove-attribution/index.md): Learn when and how to remove map attribution legally.
+- [How to make a retro map](https://docs.maptiler.com/guides/map-design/tutorials/how-to-style-a-retro-map/index.md): Create maps with vintage and retro aesthetics.
+- [How to make a pop art map](https://docs.maptiler.com/guides/map-design/tutorials/how-to-style-a-pop-art-map/index.md): Create custom maps with classic comic book aesthetics.
+- [How to make a picture-inspired map](https://docs.maptiler.com/guides/map-design/tutorials/map-styled-like-a-picture/index.md): Color-tone your maps to match any selected picture.
+- [How to make an Oktoberfest map](https://docs.maptiler.com/guides/map-design/tutorials/how-to-make-an-oktoberfest-map/index.md): Create a themed map with custom data and icons.
+- [How to make a custom ocean map](https://docs.maptiler.com/guides/map-design/tutorials/how-to-use-maptiler-ocean/index.md): Build customized maritime maps with global bathymetry data.
+- [How to create a custom 3D globe](https://docs.maptiler.com/guides/map-design/tutorials/custom-3d-globe/index.md): Create an interactive 3D globe with custom texture images.
+- [Add your data to the map](https://docs.maptiler.com/guides/adding-data/index.md): Learn how to add various data types to maps.
+- [How to upload your data](https://docs.maptiler.com/guides/adding-data/upload-files/index.md): Different methods for uploading map data files to MapTiler.
+- [Upload formats and limits](https://docs.maptiler.com/guides/adding-data/upload-formats-and-limits/index.md): Supported file formats and size limits for uploading maps and datasets.
+- [Prepare and add your images to map](https://docs.maptiler.com/guides/adding-data/use-raster-data/index.md): Host, process, and use raster image data in your maps.
+- [Prepare and add vector features to map: points, lines, areas (polygons)](https://docs.maptiler.com/guides/adding-data/use-vector-data/index.md): Prepare and add custom vector features to your maps.
+- [Data visualization](https://docs.maptiler.com/guides/data-visualization/index.md): Create circle, heatmap, and choropleth visualizations in MapTiler.
+- [GeoSplats](https://docs.maptiler.com/guides/geosplats/index.md): What GeoSplats are and how to get your 3D model onto a map.
+- [Add simple 3D object to map](https://docs.maptiler.com/guides/adding-data/add-3d-model/index.md): Learn how to add simple 3D models (GLB/glTF) to maps.
+- [Georeferencer](https://docs.maptiler.com/guides/georeferencer/index.md): Visually assign geographic locations to digital images and maps.
+- [How to georeference your image](https://docs.maptiler.com/guides/georeferencer/get-started/index.md): Step-by-step guide to georeferencing your images in MapTiler's online editor.
+- [Vector Data Editor](https://docs.maptiler.com/guides/vector-data-editor/index.md): Introduction to MapTiler's no-code Vector Data Editor.
+- [Upload existing data](https://docs.maptiler.com/guides/vector-data-editor/prepare-data-file/index.md): Upload and prepare existing vector datasets for editing.
+- [Add features to your dataset](https://docs.maptiler.com/guides/vector-data-editor/add-vector-data/index.md): Learn how to add features to your vector dataset.
+- [Modify your vector features](https://docs.maptiler.com/guides/vector-data-editor/modify-vector-data/index.md): Modify geometries, transform, and move your vector map features.
+- [Edit properties of vector features](https://docs.maptiler.com/guides/vector-data-editor/edit-properties/index.md): Edit properties and calculate elevation for vector map features.
+- [Show your vector data on a map](https://docs.maptiler.com/guides/vector-data-editor/use-vector-data/index.md): Integrate and visualize your prepared vector features on a map.
+- [Export your vector data to GeoJSON](https://docs.maptiler.com/guides/vector-data-editor/export-vector-data/index.md): Export your vector data to GeoJSON for GIS applications.
+- [3D Editor](https://docs.maptiler.com/guides/geosplats/3d-editor/index.md): Intro to 3D Editor to prepare splat model for publishing.
+- [How to capture drone data for GeoSplats](https://docs.maptiler.com/guides/geosplats/drone-capture/index.md): How to fly a drone and capture GeoSplats data.
+- [How to prepare your splat model](https://docs.maptiler.com/guides/geosplats/3d-editor/prepare-data/index.md): How to prepare your splats and upload it to the 3D Editor.
+- [How to edit your splat model](https://docs.maptiler.com/guides/geosplats/3d-editor/get-started/index.md): How to position and scale your splats using the 3D Editor.
+- [Search and location services](https://docs.maptiler.com/guides/developer/location-services/index.md): Geographic search, IP geolocation, elevation, and coordinate location services.
+- [Use place and address search](https://docs.maptiler.com/guides/developer/location-services/geocoding-search/index.md): Integrate place and address search into your map applications.
+- [How to set geocoding parameters](https://docs.maptiler.com/guides/developer/location-services/geocoding-search/parameters/index.md): Configure geocoding parameters for better results and understand search logic.
+- [Batch geocoding](https://docs.maptiler.com/guides/developer/location-services/geocoding-search/batch/index.md): Introduction to batch geocoding for processing multiple addresses efficiently.
+- [Geocoding placeType Values](https://docs.maptiler.com/guides/developer/location-services/geocoding-search/place-types-values/index.md): Description of the place type values ​​used in the geocoder.
+- [Geocoding Points of interest (POI) Category](https://docs.maptiler.com/guides/developer/location-services/geocoding-search/poi-category/index.md): List of POIs categories definitions.
+- [Locate users by IP address](https://docs.maptiler.com/guides/developer/location-services/ip-geolocation/index.md): Identify visitor location using IP geolocation for personalized experiences.
+- [Use elevation](https://docs.maptiler.com/guides/developer/location-services/elevation/index.md): Access global elevation data and generate terrain profiles easily.
+- [Transform coordinates](https://docs.maptiler.com/guides/developer/location-services/coordinates/index.md): Search coordinate systems and convert coordinates between various standards.
+- [Search coordinate systems](https://docs.maptiler.com/guides/developer/location-services/coordinates/search-coordinate-systems/index.md): Search for coordinate reference systems using the Coordinates API.
+- [Transform coordinates to another system](https://docs.maptiler.com/guides/developer/location-services/coordinates/convert-coordinates/index.md): How to transform coordinates using the MapTiler Coordinates API.
+- [Transform coordinates in batch](https://docs.maptiler.com/guides/developer/location-services/coordinates/convert-coordinates-in-batch/index.md): Transform multiple coordinate pairs in bulk using batch processing.
+- [Map usage: Sessions vs requests](https://docs.maptiler.com/guides/account/sessions-vs-requests/index.md): Understanding the difference between map sessions and tile requests.
+- [Usage analytics for sessions and requests](https://docs.maptiler.com/guides/account/usage-analytics/index.md): Monitor MapTiler API usage, tile requests, and map sessions.
+- [How to control expenses in your account](https://docs.maptiler.com/guides/account/controlling-expenses/index.md): Set spending limits to control expenses in your MapTiler account.
+- [Map export for print and games](https://docs.maptiler.com/guides/account/export-multiplier/index.md): Understanding the multiplier applied to map tiles export for print or games.
+- [Team account](https://docs.maptiler.com/guides/account/team-account/index.md): Manage multiple users, roles, and permissions with MapTiler Team accounts and SSO.
+- [Request deletion of personal data](https://docs.maptiler.com/guides/account/personal-data-deletion/index.md): How to ask MapTiler to delete your personal data.
